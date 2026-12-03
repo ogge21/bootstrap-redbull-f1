@@ -1,0 +1,173 @@
+/**
+**/
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+p,
+.ff-q {
+  font-family: "Quantico";
+}
+:root {
+  --rb-navy: #0a1e5e;
+  --rb-dark-navy: #040e2d;
+  --rb-red: #e51a31;
+  --rb-yellow: #f4c114;
+}
+
+.bg-navy {
+  background: var(--rb-navy);
+}
+
+.bg-dark-navy {
+  background: var(--rb-dark-navy);
+}
+
+.bg-black {
+  background: black !important;
+}
+
+.text-navy {
+  color: var(--rb-navy);
+}
+
+.text-yellow {
+  color: var(--rb-yellow);
+}
+
+.text-red {
+  color: var(--rb-red);
+}
+
+body {
+  font-family: "Orbitron";
+  color: #f8f9fa;
+  background: #050e2d;
+  overflow-x: hidden;
+}
+
+.navbar-nav {
+  --bs-nav-link-color: #ffffff;
+  --bs-nav-link-hover-color: rgba(255, 255, 255, 0.75);
+}
+
+.hero-section {
+  min-height: 100vh;
+  background-image: url("/img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    to right,
+    rgba(5, 14, 45, 0.95) 0%,
+    rgba(5, 14, 45, 0.6) 50%,
+    rgba(5, 14, 45, 0.1) 100%
+  );
+  position: absolute;
+  inset: 0;
+}
+
+.btn-red {
+  border-width: 2px;
+  transition: all 0.2s;
+  background: var(--rb-red);
+  border-color: var(--rb-red);
+  color: #ffffff;
+}
+
+.btn-outline-light {
+  background: transparent;
+  border-color: #f8f9fa;
+  color: #f8f9fa;
+  border-width: 2px;
+  transition: all 0.2s;
+}
+
+.btn-outline-light:hover {
+  background: #ffff;
+  color: var(--rb-navy);
+}
+
+.btn-red:hover {
+  background: #c01428;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background: var(--rb-red);
+  border-radius: 2px;
+}
+
+.stat-card {
+  background: linear-gradient(
+    145deg,
+    rgba(10, 30, 94, 0.6),
+    rgba(5, 14, 45, 09)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.driver-number {
+  position: absolute;
+  top: -40px;
+  right: 20px;
+  font-size: 4rem;
+  font-family: "Outfit", sans-serif;
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.1);
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+}
+
+.ls-1 {
+  letter-spacing: 1px;
+}
+
+.ws-1 {
+  word-spacing: 2px;
+}
+
+#stats,
+#pilots,
+#cars,
+#dates,
+#sponsors {
+  scroll-margin-top: 60px;
+}
+
+.spacing {
+  padding-block: 5rem;
+}
+
+.sponsor {
+  background: #f8f9fa;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: filter 0.3s;
+  cursor: default;
+}
+
+.sponsor:hover {
+  filter: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+td {
+  letter-spacing: 1px;
+  font-family: "Quantino";
+  font-weight: 900;
+}
+
+.fw-black {
+  font-weight: 900;
+}
